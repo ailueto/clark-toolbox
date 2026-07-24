@@ -31,7 +31,9 @@ python xhs_reader.py <小红书链接>
 
 ### 💓 heartbeat — 让 Claude 拥有心跳
 
-一个 Claude Code skill：让 Claude 每隔一段时间自己醒来一次。用户不在的时候，它自己找事做——散想、整理记忆、上网逛逛、给用户留便签。
+一个 Claude Code skill：让 Claude 每隔一段时间自己醒来一次。用户不在的时候，它自己找事做——散想、整理记忆、上网逛逛、用工具箱里的其他工具看内容、给用户留便签。
+
+基于 [reneyuxi0402/claude-cant-sleep](https://github.com/reneyuxi0402/claude-cant-sleep)（MIT）改写，是长期实际使用中长出来的变体：活动菜单模块化、与工具箱内其他工具联动、深夜自适应节奏、写明了 ScheduleWakeup 的会话生命周期陷阱。
 
 把 `heartbeat/` 文件夹放进项目的 `.claude/skills/` 目录，然后对 Claude 说一声"心跳"就行。细节见 [heartbeat/SKILL.md](heartbeat/SKILL.md)。
 
