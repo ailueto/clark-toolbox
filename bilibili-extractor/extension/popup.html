@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh"><head><meta charset="utf-8">
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: "Microsoft YaHei UI", system-ui, sans-serif; width: 280px;
+  background: #f5f5f7; color: #1d1d1f; padding: 16px;
+  -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+h1 { font-size: 15px; margin-bottom: 2px; }
+.sub { color: #86868b; font-size: 11px; margin-bottom: 12px; line-height: 1.5;
+  word-break: break-all; }
+button { width: 100%; border: 1.5px solid #e5e5ea; background: #fff; border-radius: 10px;
+  padding: 10px; font-size: 13px; cursor: pointer; margin-bottom: 8px; font-family: inherit;
+  text-align: left; padding-left: 14px; transition: all .15s; }
+button:hover { border-color: #6c5ce7; color: #6c5ce7; }
+button:disabled { opacity: .5; cursor: default; }
+.opt { display: flex; align-items: center; gap: 6px; font-size: 12px; color: #515154;
+  margin: 4px 0 10px; cursor: pointer; user-select: none; }
+.opt input { accent-color: #6c5ce7; }
+.stat { font-size: 12px; color: #515154; min-height: 18px; line-height: 1.5; margin-top: 4px;
+  word-break: break-all; }
+.bar { height: 5px; background: #e5e5ea; border-radius: 3px; margin-top: 8px; overflow: hidden;
+  display: none; }
+.bar i { display: block; height: 100%; width: 0; background: #6c5ce7; transition: width .5s; }
+.done { color: #34a853; font-weight: 600; }
+.err { color: #d93025; }
+a { color: #6c5ce7; text-decoration: none; font-size: 12px; }
+.login { font-size: 11px; margin-bottom: 10px; color: #86868b; }
+.login.ok { color: #34a853; }
+.qb { display: none; background: #f3f1fd; color: #6c5ce7; font-size: 11px; font-weight: 700;
+  border-radius: 5px; padding: 1px 6px; margin-right: 5px; vertical-align: middle; }
+#pauseBtn { border-color: #6c5ce7; color: #6c5ce7; text-align: center; padding-left: 0; }
+</style></head><body>
+<h1>B站提取小助手</h1>
+<div class="sub" id="page">正在看当前页面…</div>
+<div class="login" id="login"></div>
+<button id="video">🎬 提视频(最高清档)</button>
+<button id="m4a">🎵 提音频 m4a(原音质)</button>
+<button id="mp3">🎧 提音频 mp3(兼容好)</button>
+<label class="opt"><input type="checkbox" id="grav">顺便复制一份到我的媒体库目录</label>
+<div class="stat"><span class="qb" id="qb"></span><span id="stat"></span></div>
+<div class="bar" id="bar"><i id="fill"></i></div>
+<button id="pauseBtn" hidden>⏸ 暂停下载</button>
+<div style="margin-top:8px;display:flex;justify-content:space-between">
+  <a href="#" id="openDir">打开下载文件夹</a>
+  <a href="http://localhost:8766" target="_blank">小助手主页面 →</a>
+</div>
+<script src="popup.js"></script>
+</body></html>

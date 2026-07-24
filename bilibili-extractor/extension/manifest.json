@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "B站提取小助手",
+  "version": "1.0",
+  "description": "在B站页面一键把当前视频发给本地提取小助手,自动带上你的登录身份",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "B站提取小助手"
+  },
+  "permissions": ["cookies", "tabs"],
+  "host_permissions": [
+    "*://*.bilibili.com/*",
+    "http://localhost:8766/*",
+    "http://127.0.0.1:8766/*"
+  ]
+}

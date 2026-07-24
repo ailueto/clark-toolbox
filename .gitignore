@@ -1,0 +1,13 @@
+# 登录凭证，绝不入库
+sessdata.txt
+
+# Python
+__pycache__/
+*.pyc
+
+# 系统杂物
+.DS_Store
+Thumbs.db
+
+# 本地配置
+copy_dir.txt
