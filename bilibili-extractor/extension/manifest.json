@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "B站提取小助手",
-  "version": "1.0",
-  "description": "在B站页面一键把当前视频发给本地提取小助手,自动带上你的登录身份",
+  "version": "2.0.0",
+  "description": "把当前 B 站视频加入本地后台提取队列，并自动同步登录状态",
   "action": {
     "default_popup": "popup.html",
     "default_title": "B站提取小助手"

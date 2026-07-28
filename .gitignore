@@ -11,3 +11,14 @@ Thumbs.db
 
 # 本地配置
 copy_dir.txt
+settings.json
+
+# 二进制与构建产物
+*.exe
+*.dll
+bin/
+build/
+dist/
+*.spec
+.playwright-cli/
+output/
