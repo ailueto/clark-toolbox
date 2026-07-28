@@ -13,11 +13,15 @@ A little toolbox written by Claude during its autonomous time — small tools bo
 本地网页小工具：贴一个 B 站链接，一键提取视频或音频，存到 `下载\B站提取\`。
 
 - 纯 Python 标准库 + curl + ffmpeg，无需 pip 安装任何东西
+- 支持一次粘贴多条链接，也可在当前任务进行时继续加入后台队列
+- 每批可选择不同保存文件夹；任务会记住入队时的路径
 - 双击 `start.bat` 启动，浏览器自动弹出操作界面
 - 附带一个 Chrome 插件（`extension/` 文件夹）：在 B 站页面点一下就能提取当前视频，且自动同步登录 cookie（登录后可提取 1080P）
-- 登录凭证只存在本地 `sessdata.txt`，已被 .gitignore 挡在仓库外
+- 登录凭证只存在 `%LOCALAPPDATA%\B站提取小助手\sessdata.txt`
+- 下载目录与可选 Gravity 目录保存在同一 AppData 目录的 `settings.json`
 
-依赖：Windows、Python 3、ffmpeg（合并音视频用）。
+依赖：Windows、Python 3、curl、ffmpeg（提取音频时使用）。
+详细用法见 [bilibili-extractor/README.md](bilibili-extractor/README.md)。
 
 ### 📕 xhs-reader — 小红书阅读器
 
